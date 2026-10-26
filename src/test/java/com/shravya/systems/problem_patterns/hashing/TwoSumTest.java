@@ -9,7 +9,7 @@ public class TwoSumTest {
     void normalCase() {
         TwoSum ans = new TwoSum();
 
-        int[] arr = {1,2,3,4,5,6,7,8,9,10};
+        int[] arr = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
         int target = 7;
 
         boolean result = ans.twoSum(arr, target);
@@ -21,7 +21,7 @@ public class TwoSumTest {
     void noPairExists() {
         TwoSum ans = new TwoSum();
 
-        int[] arr = {1,2,3,4};
+        int[] arr = {1, 2, 3, 4};
         int target = 20;
 
         boolean result = ans.twoSum(arr, target);
@@ -33,7 +33,7 @@ public class TwoSumTest {
     void duplicateNumbers() {
         TwoSum ans = new TwoSum();
 
-        int[] arr = {3,3,4,5};
+        int[] arr = {3, 3, 4, 5};
         int target = 6;
 
         boolean result = ans.twoSum(arr, target);
@@ -45,7 +45,7 @@ public class TwoSumTest {
     void negativeNumbers() {
         TwoSum ans = new TwoSum();
 
-        int[] arr = {-3,4,1,7};
+        int[] arr = {-3, 4, 1, 7};
         int target = 4;
 
         boolean result = ans.twoSum(arr, target);
@@ -81,7 +81,7 @@ public class TwoSumTest {
     void pairAtEnd() {
         TwoSum ans = new TwoSum();
 
-        int[] arr = {1,2,3,7,8};
+        int[] arr = {1, 2, 3, 7, 8};
         int target = 15;
 
         boolean result = ans.twoSum(arr, target);
@@ -89,3 +89,4 @@ public class TwoSumTest {
         assertTrue(result);
     }
 }
+
